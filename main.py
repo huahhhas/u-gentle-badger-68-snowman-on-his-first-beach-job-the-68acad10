@@ -279,8 +279,9 @@ def snowman():
     cv.circle(cx + 46, 436, 13, INK)
     cv.circle(cx - 41, 431, 4.5, WHITE)
     cv.circle(cx + 51, 431, 4.5, WHITE)
-    cv.line(cx - 70, 404, cx - 26, 416, 10, INK)
-    cv.line(cx + 70, 404, cx + 26, 416, 10, INK)
+    # brows raised in cheerful determination, not anger: he loves this job
+    cv.arc(cx - 46, 420, 30, math.pi * 1.15, math.pi * 1.85, 9, INK)
+    cv.arc(cx + 46, 420, 30, math.pi * 1.15, math.pi * 1.85, 9, INK)
     cv.poly([(cx - 6, 452), (cx + 118, 474), (cx - 2, 486)], CARROT)
     cv.line(cx + 34, 460, cx + 30, 478, 5, C("#D95D00"))
     cv.line(cx + 68, 466, cx + 64, 480, 5, C("#D95D00"))
@@ -298,6 +299,10 @@ def snowman():
     cv.poly([(cx - 84, 330), (cx + 84, 330), (cx + 86, 346), (cx - 88, 346)],
             PINK)
     cv.ellipse(cx + 2, 272, 72, 16, C("#FFE29A"))
+    # meltwater dripping off the hat brim onto his cheek
+    cv.ellipse(cx - 128, 384, 9, 24, DROP, 0.9)
+    cv.circle(cx - 128, 410, 8, DROP, 0.9)
+    cv.ellipse(cx + 122, 378, 8, 19, DROP, 0.9)
     # sweat drops flying: he insists he is fine
     droplet(cx - 168, 392, 1.15, -0.7)
     droplet(cx + 172, 368, 1.0, 0.75)
